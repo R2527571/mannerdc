@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
     <head>
          <title>DIABETES</title>
@@ -7,6 +7,7 @@
     </style>     
     </head>
 <body>
+    <script src="script.js"></script>
     <p1>diabetesis a group of disease that is characterised by high blood sugar levels,resulting from the pancrease not producing enough insulin or the body not using the insulin it produce effectively.</p1>
     <h1>types of diabetes</h1>
     <ul>
@@ -14,7 +15,7 @@
             <li>type 2 diabetes : the more common type, where the body either doesn't produce enough insulin or the bodys cells become resistant to it.</li>
         </li>
     </ul>
-<h2 style="color:tomato;"> signs and symptoms of diabetes</h2>
+<h2 style="colortomato;"> signs and symptoms of diabetes</h2>
 <p style="background-color: blue;">
     <ul>
     <li>increased thirst</li>
@@ -25,7 +26,7 @@
     <li>weak erection and low sexual appertite</li>
 </ul>
 </p>
-<h3 style="background-color: blue;">If left untreated it lead to</h3>e
+<h3 style="background-color: blue;">If left untreated it lead to</h3>
 <ul>
     <li>kidney failure</li>
     <li>nerve damage</li>
@@ -34,5 +35,30 @@
  <h4 >Here are the pictures showing the effects of diabetes</h4>
  <img src="IMG-20251002-WA0037.jpg" width="20%">
  <img src="Screenshot_20251021-004919.jpg" width="30%">
+ <button onclick="document.getElementById('demo').innerHTML=Date()">The time is?</button>
+
+<p id="demo"></p>
+
+<button onclick="getLocation()">Try It</button>
+
+<p id="demo"></p>
+
+<script>
+const x = document.getElementById("demo");
+
+function getLocation() {
+  try {
+    navigator.geolocation.getCurrentPosition(showPosition);
+  } catch(err) {
+    x.innerHTML = err;
+  }
+}
+
+function showPosition(position) {
+  x.innerHTML = "Latitude: " + position.coords.latitude + 
+  "<br>Longitude: " + position.coords.longitude;
+}
+</script>
+
 </body>
-</html>
+</html>                             
